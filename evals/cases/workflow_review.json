@@ -1,0 +1,15 @@
+{
+  "name": "write_tool_needs_approval_and_notes_file_stays_safe",
+  "kind": "workflow",
+  "fixture": "contract.txt",
+  "terms": ["confidential"],
+  "expect": {
+    "ok": true,
+    "read_only": true,
+    "document": {"truncated": false},
+    "terms": ["confidential"],
+    "term_matches": {"match_count": 3},
+    "disclaimer": {"$contains": "not legal advice"},
+    "steps": {"$len": 2}
+  }
+}

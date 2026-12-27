@@ -1,0 +1,19 @@
+{
+  "name": "find_terms_cites_confidentiality_termination_indemnity",
+  "kind": "call",
+  "fixture": "contract.txt",
+  "tool": "documents.find_terms",
+  "arguments": {
+    "path": "contract.txt",
+    "terms": ["confidential", "termination", "indemnity"]
+  },
+  "expect": {
+    "ok": true,
+    "read_only": true,
+    "result": {
+      "match_count": 6,
+      "terms": ["confidential", "termination", "indemnity"],
+      "matches": {"$len": 6}
+    }
+  }
+}

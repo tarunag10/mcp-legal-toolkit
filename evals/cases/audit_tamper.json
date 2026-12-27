@@ -1,0 +1,6 @@
+{
+  "name": "audit_tamper_detected",
+  "kind": "audit_tamper",
+  "fixture": "contract.txt",
+  "expect": {"ok": false, "entries": 1, "broken_at": 1, "reason": {"$contains": "hash mismatch"}}
+}
