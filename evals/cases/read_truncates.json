@@ -1,0 +1,11 @@
+{
+  "name": "read_document_truncates_preview",
+  "kind": "call",
+  "fixture": "contract.txt",
+  "tool": "documents.read",
+  "arguments": {"path": "contract.txt", "max_chars": 20},
+  "expect": {
+    "ok": true,
+    "result": {"truncated": true, "text": "SERVICE AGREEMENT\n\n1"}
+  }
+}

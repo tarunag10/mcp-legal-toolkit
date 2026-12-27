@@ -1,0 +1,14 @@
+{
+  "name": "find_terms_rejects_empty_term_list",
+  "kind": "call",
+  "fixture": "contract.txt",
+  "tool": "documents.find_terms",
+  "arguments": {"path": "contract.txt", "terms": []},
+  "expect": {
+    "ok": false,
+    "error": {
+      "code": "invalid_arguments",
+      "details": {"$contains": "$.terms: must contain at least 1 items"}
+    }
+  }
+}

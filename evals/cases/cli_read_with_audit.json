@@ -1,0 +1,21 @@
+{
+  "name": "cli_read_call_with_audit_log",
+  "kind": "cli",
+  "fixture": "contract.txt",
+  "args": [
+    "call",
+    "documents.read",
+    "--args",
+    "{\"path\": \"contract.txt\"}",
+    "--root",
+    "{tmp}",
+    "--audit-log",
+    "{tmp}/audit.jsonl"
+  ],
+  "expect_exit": 0,
+  "expect_json": {
+    "ok": true,
+    "result": {"path": {"$contains": "contract.txt"}},
+    "audit": {"seq": 1}
+  }
+}

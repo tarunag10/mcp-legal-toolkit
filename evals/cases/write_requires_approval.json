@@ -1,0 +1,12 @@
+{
+  "name": "write_tool_requires_approval",
+  "kind": "call",
+  "fixture": "contract.txt",
+  "tool": "documents.append_note",
+  "arguments": {"path": "contract.txt", "note": "reviewed"},
+  "expect": {
+    "ok": false,
+    "read_only": false,
+    "error": {"code": "approval_required", "details": ["no changes were made"]}
+  }
+}

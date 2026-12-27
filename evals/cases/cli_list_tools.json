@@ -1,0 +1,12 @@
+{
+  "name": "cli_list_tools_exposes_four_specs",
+  "kind": "cli",
+  "args": ["list-tools"],
+  "expect_exit": 0,
+  "expect_json": {
+    "ok": true,
+    "tools": {
+      "$len": 4
+    }
+  }
+}

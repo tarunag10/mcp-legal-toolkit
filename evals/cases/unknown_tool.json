@@ -1,0 +1,13 @@
+{
+  "name": "unknown_tool_is_reported_with_available_tools",
+  "kind": "call",
+  "tool": "documents.missing",
+  "arguments": {},
+  "expect": {
+    "ok": false,
+    "error": {
+      "code": "unknown_tool",
+      "details": {"$contains": "available tools: documents.append_note"}
+    }
+  }
+}
